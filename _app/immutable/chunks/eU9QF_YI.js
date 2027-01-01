@@ -1,0 +1,1 @@
+import{nt as e}from"./BWJMBofV.js";var t=e({busy:!1}),n={note:``,at:0},r=5e3;function i(e){n={note:`Q${e} saved`,at:Date.now()}}function a(){let{note:e,at:t}=n;return n={note:``,at:0},Date.now()-t<r?e:``}export{i as n,a as r,t};

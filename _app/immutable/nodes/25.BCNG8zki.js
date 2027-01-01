@@ -1,0 +1,1 @@
+import"../chunks/D0RMDShU.js";import{A as e,M as o,Y as a,ft as r,pt as i}from"../chunks/BWJMBofV.js";import{n}from"../chunks/Bwnj81Ek.js";import{t}from"../chunks/gT6p7a-a.js";var s=o(`<p class="wait svelte-laviv3">Opening…</p>`);function c(o,c){i(c,!0),a(()=>{n(`${t}/studio/pick/picklist/`,{replace:!0})});var l=s();e(o,l),r()}export{c as component};

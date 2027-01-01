@@ -1,0 +1,1 @@
+import{t}from"./nLXSiCfw.js";var e=t(`/`).replace(/\/$/,``);export{e as t};
